@@ -1,0 +1,16 @@
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.Form1.resources
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.csproj.GenerateResource.cache
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.AssemblyInfoInputs.cache
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.AssemblyInfo.cs
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.csproj.CoreCompileInputs.cache
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\bin\Debug\net10.0-windows\GestorTareasWinForm.exe
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\bin\Debug\net10.0-windows\GestorTareasWinForm.deps.json
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\bin\Debug\net10.0-windows\GestorTareasWinForm.runtimeconfig.json
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\bin\Debug\net10.0-windows\GestorTareasWinForm.dll
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\bin\Debug\net10.0-windows\GestorTareasWinForm.pdb
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.dll
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\refint\GestorTareasWinForm.dll
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.pdb
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\GestorTareasWinForm.genruntimeconfig.cache
+C:\Users\Dani\source\repos\GestorTareasWinForm\GestorTareasWinForm\obj\Debug\net10.0-windows\ref\GestorTareasWinForm.dll
